@@ -1,10 +1,7 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: nginx-Pod
-  labels:
-    app: nginx
-
+  name: nginx-pod
 spec:
   containers:
     - name: nginx-container
