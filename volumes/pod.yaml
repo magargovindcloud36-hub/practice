@@ -6,7 +6,7 @@ spec:
   volumes:
     - name: my-vol
       persistentVolumeClaim:
-        claimName: mypvc
+        claimName: nginx-pvc
 
   containers:
     - name: nginx-container
